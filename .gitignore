@@ -1,0 +1,7 @@
+# Relatórios gerados localmente (podem conter dados pessoais de saúde)
+relatorios/
+*.local.md
+
+# Sistema
+.DS_Store
+Thumbs.db

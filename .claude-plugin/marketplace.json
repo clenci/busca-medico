@@ -1,0 +1,17 @@
+{
+  "name": "busca-medico",
+  "description": "Marketplace com o plugin busca-medico: pesquisa e ranqueia médicos de um convênio a partir de avaliações públicas.",
+  "owner": {
+    "name": "busca-medico"
+  },
+  "plugins": [
+    {
+      "name": "busca-medico",
+      "source": "./plugins/busca-medico",
+      "description": "Skill que cruza o guia médico do convênio com avaliações do Doctoralia e do Google e devolve um ranking com riscos e roteiro de ligação.",
+      "version": "0.1.0",
+      "category": "saude",
+      "keywords": ["medico", "convenio", "doctoralia", "avaliacoes", "plano-de-saude"]
+    }
+  ]
+}

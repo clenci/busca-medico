@@ -1,0 +1,11 @@
+{
+  "name": "busca-medico",
+  "version": "0.1.0",
+  "description": "Busca e ranqueia médicos de um convênio cruzando o guia médico com avaliações do Doctoralia e do Google.",
+  "author": {
+    "name": "clenci",
+    "url": "https://github.com/clenci"
+  },
+  "repository": "https://github.com/clenci/busca-medico",
+  "keywords": ["medico", "convenio", "doctoralia", "avaliacoes", "plano-de-saude"]
+}
